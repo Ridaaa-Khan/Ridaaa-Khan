@@ -59,13 +59,6 @@ Git • GitHub • VS Code • Postman
 
 ---
 
-### 📫 Connect With Me
-
-- LinkedIn: https://www.linkedin.com/in/rida-khan1008
-- GitHub: https://github.com/Ridaaa-Khan
-
----
-
 <p align="center">
   <i>Building, learning, and improving one project at a time.</i>
 </p>
